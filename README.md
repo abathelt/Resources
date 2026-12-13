@@ -507,6 +507,7 @@ Select file types, keywords, and search engines for precise OSINT collection.
 - [Email-checker](https://email-checker.net/)
 - [Dehashed](https://dehashed.com/)
 - [WhatsMyName](https://whatsmyname.app/)
+- [UserSearch](https://usersearch.com/) - Username, email and phone research with integrated premium OSINT data; some username checks need no account, while full access requires an account and premium data is paid.
 - [Snaptik](https://snaptik.app/pl) - download TikTok videos
 - [GoSearch](https://github.com/ibnaleem/gosearch) - is an efficient and reliable OSINT tool designed for uncovering digital footprints associated with a given username.
  ##### Tools for searching emails for a specific domain: 
